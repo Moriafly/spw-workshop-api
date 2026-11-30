@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "com.github.Moriafly"
-version = "0.1.0-dev23"
+version = libs.versions.spw.workshop.api.get()
 
 java {
     sourceCompatibility = JavaVersion.VERSION_25
