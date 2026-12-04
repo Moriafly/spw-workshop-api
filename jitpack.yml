@@ -1,0 +1,7 @@
+jdk:
+  - openjdk25
+install:
+  - >-
+    env -u MAVEN_CENTRAL_MIRROR ./gradlew clean
+    -Pgroup="$GROUP" -Pversion="$VERSION"
+    -x test assemble publishToMavenLocal --console=plain --info
